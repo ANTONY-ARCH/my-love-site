@@ -1,0 +1,259 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, pink, lightblue);
+    text-align: center;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+h2 {
+    color: red;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+button {
+    padding: 15px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 10px;
+}
+
+#yesBtn {
+    background-color: green;
+    color: white;
+}
+
+#noBtn {
+    background-color: red;
+    color: white;
+    position: absolute;
+}
+.love-page {
+    height: 100vh;
+    background: linear-gradient(to top, #ff9a9e, #fad0c4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+.love-text {
+    font-size: 60px;
+    animation: pop 1s ease;
+}
+
+.love-sub {
+    font-size: 30px;
+    margin-top: 10px;
+}
+
+.love-message {
+    margin-top: 20px;
+    font-size: 20px;
+    max-width: 500px;
+}
+
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+/* Floating hearts */
+.hearts span {
+    position: absolute;
+    color: red;
+    font-size: 20px;
+    animation: float 5s linear infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-800px);
+        opacity: 0;
+    }
+}
+.from-tony {
+    margin-top: 40px;
+    font-size: 18px;
+    font-style: italic;
+    opacity: 0; /* start hidden */
+    animation: fadeIn 2s ease forwards;
+    animation-delay: 2s; /* delay before showing */
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+animation-delay: 3s;
+.start-screen {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    color: white;
+}
+
+#openBtn {
+    padding: 15px 25px;
+    font-size: 18px;
+    background: pink;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 20px;
+}
+#openBtn {
+    padding: 15px 30px;
+    font-size: 20px;
+    background: linear-gradient(45deg, pink, red);
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    margin-top: 20px;
+    color: white;
+    box-shadow: 0 0 20px rgba(255, 0, 100, 0.7);
+    animation: pulse 1.5s infinite;
+    transition: transform 0.3s;
+}
+
+#openBtn:hover {
+    transform: scale(1.1);
+}
+
+/* Glow pulse */
+@keyframes pulse {
+    0% { box-shadow: 0 0 10px rgba(255, 0, 100, 0.5); }
+    50% { box-shadow: 0 0 30px rgba(255, 0, 100, 1); }
+    100% { box-shadow: 0 0 10px rgba(255, 0, 100, 0.5); }
+}
+.magic-heart {
+    position: absolute;
+    font-size: 20px;
+    animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+    0% {
+        transform: scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(var(--x), var(--y)) scale(1.5);
+        opacity: 0;
+    }
+}
+.start-screen, .container {
+    transition: opacity 0.8s ease;
+}
+/* Container style */
+.container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at top, #ff9a9e, #fad0c4);
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+}
+
+/* Typewriter message */
+#typewriter {
+    font-size: 28px;
+    color: white;
+    font-weight: 500;
+    text-shadow: 1px 1px 5px #ff77aa;
+}
+
+/* Question text */
+#question {
+    margin-top: 30px;
+    font-size: 32px;
+    color: #ff2e63;
+    text-shadow: 2px 2px 10px #ff77aa;
+    animation: pop 0.5s ease forwards;
+}
+
+/* Buttons styling */
+.buttons button {
+    padding: 15px 30px;
+    font-size: 20px;
+    margin: 15px;
+    border-radius: 25px;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: white;
+    box-shadow: 0 0 15px rgba(255, 0, 100, 0.7);
+}
+
+#yesBtn {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+#noBtn {
+    background: linear-gradient(45deg, #ff6a00, #ee0979);
+    position: absolute;
+}
+
+/* Button hover effects */
+.buttons button:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 25px rgba(255, 0, 150, 1);
+}
+
+/* Pop animation */
+@keyframes pop {
+    0% { transform: scale(0); }
+    100% { transform: scale(1); }
+}
+
+/* Floating hearts */
+.hearts span {
+    position: absolute;
+    color: #ff69b4;
+    font-size: 20px;
+    animation: float 6s linear infinite;
+    user-select: none;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); opacity: 1; }
+    100% { transform: translateY(-900px) rotate(360deg); opacity: 0; }
+}
+.container {
+    opacity: 0;
+    transition: opacity 1s ease;
+}
+.container.show {
+    opacity: 1;
+}
